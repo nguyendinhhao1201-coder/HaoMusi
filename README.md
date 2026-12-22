@@ -1,2 +1,2 @@
 # HaoMusi
-lightweight music browser inspired by tonal
+app nghe nhac cua thang hao dep trai lam 
